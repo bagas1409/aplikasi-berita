@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Alata&family=Comic+Relief:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Comic+Relief:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+/* 2. Style untuk gambar di HALAMAN PUBLIK (Detail Artikel) */
+.article-content img {
+  width: 100% !important; /* Paksa lebar menjadi 100% dari kolom konten */
+  height: 450px !important; /* Tetapkan tinggi maksimum yang diinginkan */
+  object-fit: cover !important; /* Pastikan gambar mengisi area tanpa distorsi (mungkin sedikit ter-crop) */
+  display: block !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+
+
+.ProseMirror img {
+  max-width: 10% !important; /* Ukuran tetap kecil saat mengedit */
+  height: auto !important;
+  display: block !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+
+/* 3. Style untuk GAMBAR UTAMA di atas artikel */
+.article-featured-image {
+  width: 100% !important;
+  height: 450px !important;
+  object-fit: cover !important;
+}
+
+/* frontend/src/index.css */
+
+/* Mengatur ulang box-sizing agar layout lebih bisa diprediksi */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Memaksa scrollbar selalu ada untuk lebar yang konsisten */
+html {
+  overflow-y: scroll;
+}
+
+/* Menghapus margin default dan memberi padding untuk navbar */
+body {
+  margin: 0;
+  padding-top: 56px; /* Sesuaikan dengan tinggi navbar Anda */
+  font-family: "Merriweather Sans", sans-serif;
+  line-height: 1.5;
+
+  /* MENGGANTI LATAR BELAKANG PUTIH DENGAN GRADASI */
+  background: linear-gradient(to bottom, #1c2331, #2a3b4c);
+  color: #FFFFFF; /* Mengubah warna teks default menjadi putih terang */
+}
+
+/* Membuat semua paragraf rata kanan-kiri */
+p {
+  text-align: justify;
+}
+
+/* =============================================== */
+/* PENYESUAIAN TEMA GELAP UNTUK KOMPONEN BOOTSTRAP
+/* =============================================== */
+
+/* Membuat kartu berita memiliki latar belakang gelap */
+.card {
+  background-color: #2a3b4c !important;
+  border-color: #4f5b6b !important;
+  color: #FFFFFF !important;
+}
+
+.card-title {
+    color: #FFFFFF !important;
+}
+
+/* Membuat teks 'muted' (seperti nama penulis) terlihat di latar gelap */
+.text-muted {
+  color: #adb5bd !important;
+}
+
+/* Membuat tabel di dasbor memiliki tema gelap */
+.table-striped {
+    color: #FFFFFF !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    --bs-table-accent-bg: rgba(255, 255, 255, 0.05);
+}
+
+/* === PENYESUAIAN WARNA NAVBAR & FOOTER === */
+.navbar.bg-dark {
+  background-color: #1c2331 !important; /* Samakan dengan warna atas gradasi */
+  border-bottom: 1px solid #4f5b6b; /* Beri garis pemisah tipis */
+}
+
+footer.bg-dark {
+  background-color: #1c2331 !important; /* Samakan dengan warna atas gradasi */
+  border-top: 1px solid #4f5b6b; /* Beri garis pemisah tipis */
+}
+
+/* === MENGGANTI WARNA BIRU MENJADI ABU-ABU === */
+.btn-primary {
+  background-color: #4f5b6b !important;
+  border-color: #6c757d !important;
+}
+
+.btn-primary:hover {
+  background-color: #6c757d !important;
+  border-color: #7a828a !important;
+}
+
+/* Mengubah warna judul biru di footer menjadi putih */
+footer h5 {
+  color: #FFFFFF !important;
+}
+
+/* Mengubah warna badge kategori di kartu berita */
+.badge.bg-primary {
+  background-color: #4f5b6b !important;
+  border: 1px solid #6c757d !important;
+}
+
+/* =============================================== */
+
+
+/* =============================================== */
+/* EFEK SALJU
+/* =============================================== */
+.snow-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* Agar tidak menghalangi klik */
+  z-index: -1; /* Berada di belakang konten */
+  overflow: hidden;
+}
+
+.snowflake {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: snowfall linear infinite;
+}
+
+/* Animasi untuk salju yang turun */
+@keyframes snowfall {
+  0% {
+    transform: translateY(-10vh) translateX(var(--x-start));
+  }
+  100% {
+    transform: translateY(110vh) translateX(var(--x-end));
+  }
+}

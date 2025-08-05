@@ -1,0 +1,53 @@
+{
+  "articles": [
+
+  ],
+  "users": [
+    {
+      "id": 3,
+      "fullName": "admin",
+      "email": "tenjinhokage@gmail.com",
+      "password": "$2b$10$0wiEqiLN3mvH/mFsuVJaD.D9e5NMnGTt0/BP/HtNC5PvN8rxMD9C.",
+      "role": "ADMIN",
+      "isActive": true
+    },
+    {
+      "id": 4,
+      "fullName": "bagas permana",
+      "email": "bagaspermana1409@gmail.com",
+      "password": "$2b$10$DVlY8uKF2kPoZ4S4r5JKGuglwZw7u6/bJ1.YtIjFWwH.FnnsS2QDS",
+      "role": "JURNALIS",
+      "isActive": true
+    },
+    {
+      "id": 5,
+      "fullName": "bintang",
+      "email": "bintangpatra@gmail.com",
+      "password": "$2b$10$ZTHdn.4FCuIB6s0q2TYBI.tnhl.3ppYSDhUb0hPkq5.d4lDuXLbmC",
+      "role": "JURNALIS",
+      "isActive": true
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Berita Lokal"
+    },
+    {
+      "id": 2,
+      "name": "Teknologi"
+    },
+    {
+      "id": 3,
+      "name": "Olahraga"
+    },
+    {
+      "id": 4,
+      "name": "Edukasi"
+    },
+    {
+      "id": 5,
+      "name": "Gaya Hidup"
+    }
+  ]
+}
